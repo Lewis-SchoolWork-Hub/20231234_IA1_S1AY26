@@ -75,6 +75,17 @@ html,body{
  text-decoration:none; 
   font-weight:700; }
 
+/* ---------- Global Subtle Background Overlay ---------- */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: url('Assets/Background3.jpg') no-repeat center center/cover;
+  opacity: 0.18; /* 👈 adjusts strength — try 0.1–0.25 */
+  z-index: -1; /* keeps it behind all content */
+  pointer-events: none; /* ensures links & buttons still work */
+}
+
 /* -------------------------------------------------
    HERO  –  BIG background leaf, beginner-friendly
 -------------------------------------------------- */
