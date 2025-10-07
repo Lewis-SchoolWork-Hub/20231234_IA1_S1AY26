@@ -502,3 +502,20 @@ ol{ margin:0; padding-left:1.2rem; }
   }
 
 }
+
+.storyboard ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 1rem;
+}
+.storyboard li {
+  margin-bottom: 0.5rem;
+}
+.storyboard a {
+  color: var(--accent);
+  text-decoration: none;
+}
+.storyboard a:hover {
+  text-decoration: underline;
+}
+
